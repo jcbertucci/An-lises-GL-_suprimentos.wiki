@@ -36,5 +36,4 @@
 
 A distribuição de compras entre os diferentes compradores e categorias reflete uma clara segmentação por áreas de especialidade. Enquanto **DSANTOS** lidera em **Energia** e em grande parte das compras da unidade SP Expo, **JBERTUCCI** e **FCAMARGO** são mais ativos em **Manutenção** e **Cleaning Services** em várias unidades.
 
-Se precisar de uma análise mais detalhada sobre uma categoria ou comprador específico, ou se deseja alguma correção, estou à disposição para ajustá-la.
 
