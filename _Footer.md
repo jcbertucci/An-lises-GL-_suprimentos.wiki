@@ -1,21 +1,42 @@
 <html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
+      xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:x="urn:schemas-microsoft-com:office:excel"
+      xmlns="http://www.w3.org/TR/REC-html40">
 
 <head>
+    <meta name=ProgId content=Excel.Sheet>
+    <meta name=Generator content="Microsoft Excel 15">
+    <link id=Main-File rel=Main-File
+    href="file:///C:/Users/JOSE~1.BER/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+    <link rel=File-List
+    href="file:///C:/Users/JOSE~1.BER/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+    <style>
+        table {
+            mso-displayed-decimal-separator: "\.";
+            mso-displayed-thousand-separator: "\,";
+        }
 
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/JOSE~1.BER/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/JOSE~1.BER/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
-<!--table
-	{mso-displayed-decimal-separator:"\.";
-	mso-displayed-thousand-separator:"\,";}
-@page
+        /* Adicione um contêiner com barra de rolagem horizontal */
+        .scrollable-table-container {
+            width: 100%; /* Defina a largura desejada */
+            overflow-x: auto; /* Permite a rolagem horizontal */
+            white-space: nowrap; /* Impede a quebra de linha no conteúdo da tabela */
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Use um div para criar a área rolável -->
+    <div class="scrollable-table-container">
+        <!-- Sua tabela Excel ou conteúdo aqui -->
+        <table>
+            <!-- Defina o conteúdo da tabela -->
+        </table>
+    </div>
+</body>
+
+</html>
+
 	{margin:.79in .51in .79in .51in;
 	mso-header-margin:.31in;
 	mso-footer-margin:.31in;}
