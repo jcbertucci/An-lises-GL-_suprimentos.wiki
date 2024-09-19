@@ -1,0 +1,534 @@
+# Análise Top Categorias por Comprador e BU (Filtrado por > 10k)
+
+## Comprador: DIERICH
+### BU: SP Expo
+- **Categoria Manutenção São Paulo**: R$ 330.5K
+- **Categoria Waste treatment and scrap**: R$ 30.3K
+
+### BU: Anhembi
+- **Categoria Manutenção São Paulo**: R$ 11.6M
+- **Categoria Energia**: R$ 9.1M
+- **Categoria Safety**: R$ 5.1M
+- **Categoria Locação de Equipamentos**: R$ 2.2M
+- **Categoria Paisagismo**: R$ 1.2M
+- **Categoria Cleaning services**: R$ 715.9K
+- **Categoria Administrativo**: R$ 708.9K
+- **Categoria Intragroup**: R$ 619.6K
+
+### BU: Live_SP
+- **Categoria Locação de Equipamentos**: R$ 389.1K
+
+### BU: Santos
+- **Categoria Safety**: R$ 209.2K
+- **Categoria Manutenção São Paulo**: R$ 139.9K
+- **Categoria Cleaning services**: R$ 19.2K
+
+### BU: Holding
+- **Categoria IT**: R$ 10.4K
+
+
+## Comprador: DSANTOS
+### BU: SP Expo
+- **Categoria Energia**: R$ 34.0M
+- **Categoria Manutenção São Paulo**: R$ 21.6M
+- **Categoria Safety**: R$ 10.2M
+- **Categoria Locação de Equipamentos**: R$ 2.2M
+- **Categoria Paisagismo**: R$ 1.6M
+- **Categoria Cleaning services**: R$ 1.4M
+- **Categoria Material Elétrico**: R$ 958.8K
+- **Categoria Administrativo**: R$ 549.8K
+
+### BU: Riocentro         
+- **Categoria Safety**: R$ 2.5M
+- **Categoria Energia**: R$ 333.1K
+- **Categoria Manutenção Rio de Janeiro**: R$ 204.5K
+- **Categoria IT**: R$ 184.8K
+- **Categoria Marketing**: R$ 125.2K
+- **Categoria Locação de Equipamentos**: R$ 11.8K
+
+### BU: Anhembi
+- **Categoria Manutenção São Paulo**: R$ 5.6M
+- **Categoria Energia**: R$ 2.0M
+- **Categoria Safety**: R$ 824.3K
+- **Categoria Paisagismo**: R$ 281.0K
+- **Categoria Cleaning services**: R$ 114.9K
+- **Categoria Intragroup**: R$ 81.1K
+- **Categoria Locação de Equipamentos**: R$ 78.3K
+- **Categoria Bulding fire safety**: R$ 50.6K
+
+### BU: Live_SP
+- **Categoria Safety**: R$ 1.7M
+- **Categoria Operational overhead's management**: R$ 660.2K
+- **Categoria Wood**: R$ 440.6K
+- **Categoria Material Elétrico**: R$ 418.3K
+- **Categoria Manutenção São Paulo**: R$ 266.6K
+- **Categoria Administrativo**: R$ 260.2K
+- **Categoria Mobiliário**: R$ 246.2K
+- **Categoria Material Produção Live**: R$ 195.6K
+
+### BU: SPE Salv
+- **Categoria Manutenção Salvador**: R$ 863.9K
+- **Categoria Safety**: R$ 861.8K
+- **Categoria Cleaning services**: R$ 355.8K
+- **Categoria Manutenção São Paulo**: R$ 296.0K
+- **Categoria Locação de Equipamentos**: R$ 222.2K
+- **Categoria Energia**: R$ 68.4K
+- **Categoria Multi technologies**: R$ 37.8K
+
+### BU: Arena
+- **Categoria Safety**: R$ 1.3M
+- **Categoria Manutenção Rio de Janeiro**: R$ 117.9K
+
+### BU: Lagune
+- **Categoria Safety**: R$ 1.7M
+- **Categoria Manutenção Rio de Janeiro**: R$ 87.1K
+- **Categoria Energia**: R$ 10.1K
+
+### BU: Santos
+- **Categoria Manutenção São Paulo**: R$ 2.8M
+- **Categoria Energia**: R$ 1.4M
+- **Categoria Safety**: R$ 911.3K
+- **Categoria Cleaning services**: R$ 335.2K
+- **Categoria Locação de Equipamentos**: R$ 166.8K
+- **Categoria Marketing**: R$ 159.3K
+- **Categoria Material Elétrico**: R$ 83.0K
+- **Categoria Bulding fire safety**: R$ 70.7K
+
+### BU: Live_RJ
+- **Categoria Safety**: R$ 854.7K
+- **Categoria Manutenção Rio de Janeiro**: R$ 19.0K
+- **Categoria Locação de Equipamentos**: R$ 18.5K
+
+### BU: Holding
+- **Categoria Mobiliário**: R$ 274.4K
+- **Categoria IT**: R$ 213.5K
+- **Categoria EPI**: R$ 85.2K
+- **Categoria Multi technologies**: R$ 64.5K
+- **Categoria F&B / Catering**: R$ 34.0K
+- **Categoria Marketing**: R$ 29.9K
+- **Categoria Audiovisual**: R$ 12.6K
+- **Categoria Material de Escritório**: R$ 11.5K
+
+### BU: Exhi_SP
+- **Categoria F&B / Catering**: R$ 60.8K
+- **Categoria IT**: R$ 10.3K
+
+
+## Comprador: EFERREIRA
+### BU: SPE Salv
+- **Categoria Manutenção Salvador**: R$ 5.1M
+- **Categoria Safety**: R$ 2.5M
+- **Categoria Multi technologies**: R$ 1.2M
+- **Categoria Cleaning services**: R$ 895.5K
+- **Categoria Locação de Equipamentos**: R$ 528.9K
+- **Categoria Marketing**: R$ 445.0K
+- **Categoria Material Elétrico**: R$ 363.2K
+- **Categoria Recursos Humanos**: R$ 137.2K
+
+
+## Comprador: FCAMARGO
+### BU: Riocentro         
+- **Categoria Manutenção Rio de Janeiro**: R$ 12.1M
+- **Categoria Material Elétrico**: R$ 912.3K
+- **Categoria Cleaning services**: R$ 572.4K
+- **Categoria Waste treatment and scrap**: R$ 549.5K
+- **Categoria Material Produção Live**: R$ 420.3K
+- **Categoria Energia**: R$ 324.2K
+- **Categoria Bulding fire safety**: R$ 315.8K
+- **Categoria Locação de Veículo Elétrico**: R$ 295.2K
+
+### BU: SPE Salv
+- **Categoria Manutenção Salvador**: R$ 680.5K
+- **Categoria Material Elétrico**: R$ 650.2K
+- **Categoria Marketing**: R$ 98.8K
+- **Categoria F&B / Catering**: R$ 62.9K
+- **Categoria Locação de Equipamentos**: R$ 30.2K
+- **Categoria Paisagismo**: R$ 13.9K
+
+### BU: Arena
+- **Categoria Manutenção Rio de Janeiro**: R$ 6.3M
+- **Categoria Manutenção São Paulo**: R$ 256.3K
+- **Categoria Material Elétrico**: R$ 175.2K
+- **Categoria Energia**: R$ 110.8K
+- **Categoria Mobiliário**: R$ 86.5K
+- **Categoria Bulding fire safety**: R$ 86.4K
+- **Categoria Locação de Equipamentos**: R$ 62.7K
+- **Categoria Wood**: R$ 45.5K
+
+### BU: Lagune
+- **Categoria Manutenção Rio de Janeiro**: R$ 1.5M
+- **Categoria Temporary work**: R$ 440.8K
+- **Categoria Mobiliário**: R$ 424.5K
+- **Categoria Cleaning services**: R$ 181.8K
+- **Categoria Energia**: R$ 120.0K
+- **Categoria Bulding fire safety**: R$ 89.6K
+- **Categoria Material Elétrico**: R$ 52.7K
+- **Categoria Marketing**: R$ 30.2K
+
+### BU: Holding
+- **Categoria IT**: R$ 331.5K
+- **Categoria Manutenção Rio de Janeiro**: R$ 22.2K
+
+
+## Comprador: IAUGUSTO
+### BU: SP Expo
+- **Categoria Jurídico**: R$ 273.0K
+- **Categoria Financeiro**: R$ 236.3K
+- **Categoria Administrativo**: R$ 55.6K
+- **Categoria Travel**: R$ 26.9K
+- **Categoria Energia**: R$ 10.4K
+
+### BU: Riocentro         
+- **Categoria Jurídico**: R$ 2.0M
+- **Categoria Financeiro**: R$ 161.5K
+- **Categoria Manutenção Rio de Janeiro**: R$ 78.7K
+- **Categoria Energia**: R$ 47.3K
+- **Categoria Travel**: R$ 38.5K
+- **Categoria Recursos Humanos**: R$ 28.1K
+- **Categoria Phones & Wi-Fi**: R$ 25.5K
+- **Categoria F&B / Catering**: R$ 20.1K
+
+### BU: Anhembi
+- **Categoria Jurídico**: R$ 336.8K
+- **Categoria Financeiro**: R$ 86.6K
+- **Categoria Travel**: R$ 11.2K
+
+### BU: Live_SP
+- **Categoria Operational overhead's management**: R$ 626.7K
+- **Categoria Jurídico**: R$ 406.9K
+- **Categoria Financeiro**: R$ 352.0K
+- **Categoria Locação de Equipamentos**: R$ 322.4K
+- **Categoria Logística**: R$ 285.8K
+- **Categoria Travel**: R$ 177.3K
+- **Categoria IT**: R$ 144.2K
+- **Categoria Administrativo**: R$ 130.6K
+
+### BU: SPE Salv
+- **Categoria Financeiro**: R$ 185.6K
+- **Categoria Jurídico**: R$ 46.6K
+- **Categoria Manutenção Salvador**: R$ 30.4K
+- **Categoria Travel**: R$ 27.1K
+- **Categoria Intragroup**: R$ 15.5K
+
+### BU: Arena
+- **Categoria Jurídico**: R$ 309.6K
+- **Categoria Cleaning services**: R$ 298.0K
+- **Categoria Temporary work**: R$ 120.0K
+- **Categoria Marketing**: R$ 90.0K
+- **Categoria Travel**: R$ 53.3K
+- **Categoria Intragroup**: R$ 26.3K
+- **Categoria Manutenção Rio de Janeiro**: R$ 18.7K
+- **Categoria Administrativo**: R$ 16.3K
+
+### BU: Lagune
+- **Categoria F&B / Catering**: R$ 613.2K
+- **Categoria Cleaning services**: R$ 199.4K
+- **Categoria IT**: R$ 112.4K
+- **Categoria Financeiro**: R$ 84.6K
+- **Categoria Jurídico**: R$ 84.5K
+- **Categoria Manutenção Rio de Janeiro**: R$ 67.5K
+- **Categoria Material de Limpeza**: R$ 45.0K
+- **Categoria Audiovisual**: R$ 37.5K
+
+### BU: Exhi_RJ     
+- **Categoria Marketing**: R$ 2.1M
+- **Categoria Intragroup**: R$ 1.2M
+- **Categoria Financeiro**: R$ 983.0K
+- **Categoria Jurídico**: R$ 327.0K
+- **Categoria Material Elétrico**: R$ 287.2K
+- **Categoria Temporary work**: R$ 279.5K
+- **Categoria Travel**: R$ 155.1K
+- **Categoria Audiovisual**: R$ 150.4K
+
+### BU: Santos
+- **Categoria Jurídico**: R$ 58.4K
+
+### BU: Live_RJ
+- **Categoria Locação de Equipamentos**: R$ 1.1M
+- **Categoria Energia**: R$ 1.0M
+- **Categoria Material Produção Live**: R$ 252.8K
+- **Categoria Temporary work**: R$ 183.9K
+- **Categoria Operational overhead's management**: R$ 171.9K
+- **Categoria Cleaning services**: R$ 105.0K
+- **Categoria Audiovisual**: R$ 103.2K
+- **Categoria Financeiro**: R$ 99.6K
+
+### BU: Holding
+- **Categoria Marketing**: R$ 1.0M
+- **Categoria Jurídico**: R$ 728.0K
+- **Categoria Cleaning services**: R$ 562.5K
+- **Categoria Financeiro**: R$ 222.3K
+- **Categoria Travel**: R$ 201.6K
+- **Categoria Phones & Wi-Fi**: R$ 180.7K
+- **Categoria IT**: R$ 144.9K
+- **Categoria Administrativo**: R$ 68.2K
+
+### BU: Exhi_SP
+- **Categoria Marketing**: R$ 343.2K
+- **Categoria Travel**: R$ 150.5K
+- **Categoria F&B / Catering**: R$ 10.1K
+
+
+## Comprador: JBERTUCCI
+### BU: SP Expo
+- **Categoria Energia**: R$ 62.9K
+
+### BU: Riocentro         
+- **Categoria Manutenção Rio de Janeiro**: R$ 23.1M
+- **Categoria Cleaning services**: R$ 1.6M
+- **Categoria Bulding fire safety**: R$ 641.9K
+- **Categoria Safety**: R$ 149.9K
+- **Categoria Locação de Veículo Elétrico**: R$ 146.4K
+- **Categoria Energia**: R$ 119.1K
+- **Categoria Material Elétrico**: R$ 117.0K
+- **Categoria Jurídico**: R$ 76.0K
+
+### BU: Live_SP
+- **Categoria Manutenção São Paulo**: R$ 11.5K
+
+### BU: SPE Salv
+- **Categoria Manutenção Salvador**: R$ 255.2K
+
+### BU: Arena
+- **Categoria Manutenção Rio de Janeiro**: R$ 2.7M
+- **Categoria Carpete / Pisos**: R$ 405.0K
+- **Categoria Bulding fire safety**: R$ 149.3K
+- **Categoria Multi technologies**: R$ 93.3K
+- **Categoria Material Elétrico**: R$ 41.5K
+
+### BU: Lagune
+- **Categoria Manutenção Rio de Janeiro**: R$ 1.3M
+- **Categoria IT**: R$ 386.5K
+- **Categoria Material Elétrico**: R$ 113.4K
+- **Categoria Bulding fire safety**: R$ 95.8K
+- **Categoria Cleaning services**: R$ 69.1K
+- **Categoria Travel**: R$ 67.4K
+- **Categoria Energia**: R$ 61.2K
+- **Categoria F&B / Catering**: R$ 52.1K
+
+### BU: Holding
+- **Categoria Marketing**: R$ 39.9K
+
+
+## Comprador: JCARVALHO
+### BU: SP Expo
+- **Categoria Manutenção São Paulo**: R$ 462.1K
+- **Categoria Energia**: R$ 161.7K
+- **Categoria Locação de Equipamentos**: R$ 71.9K
+- **Categoria Material Elétrico**: R$ 48.9K
+- **Categoria EPI**: R$ 13.4K
+- **Categoria Material de Limpeza**: R$ 11.4K
+- **Categoria Recursos Humanos**: R$ 10.1K
+
+### BU: Anhembi
+- **Categoria Manutenção São Paulo**: R$ 265.5K
+- **Categoria Material Elétrico**: R$ 259.3K
+- **Categoria Material de Limpeza**: R$ 68.2K
+
+### BU: Live_SP
+- **Categoria Recursos Humanos**: R$ 46.4K
+- **Categoria Material Produção Live**: R$ 32.3K
+- **Categoria Mobiliário**: R$ 24.4K
+- **Categoria Audiovisual**: R$ 12.1K
+
+### BU: Santos
+- **Categoria Manutenção São Paulo**: R$ 85.9K
+
+### BU: Holding
+- **Categoria Recursos Humanos**: R$ 71.9K
+- **Categoria Material de Limpeza**: R$ 13.1K
+
+
+## Comprador: JMARTINS
+### BU: SP Expo
+- **Categoria Manutenção São Paulo**: R$ 827.3K
+- **Categoria Marketing**: R$ 636.5K
+- **Categoria Energia**: R$ 285.6K
+- **Categoria Material Elétrico**: R$ 128.6K
+- **Categoria Locação de Equipamentos**: R$ 104.0K
+- **Categoria Material de Limpeza**: R$ 10.6K
+
+### BU: Santos
+- **Categoria Manutenção São Paulo**: R$ 23.7K
+
+
+## Comprador: JQUADROS
+### BU: SP Expo
+- **Categoria Manutenção São Paulo**: R$ 802.6K
+- **Categoria Material Elétrico**: R$ 19.3K
+
+### BU: Live_SP
+- **Categoria Material Produção Live**: R$ 995.0K
+- **Categoria Carpete / Pisos**: R$ 986.9K
+- **Categoria Wood**: R$ 763.1K
+- **Categoria Material Elétrico**: R$ 266.0K
+- **Categoria Comunicação Visual**: R$ 94.5K
+- **Categoria Manutenção São Paulo**: R$ 61.1K
+- **Categoria Logística**: R$ 32.9K
+- **Categoria EPI**: R$ 16.2K
+
+### BU: Santos
+- **Categoria Manutenção São Paulo**: R$ 72.6K
+
+
+## Comprador: LCOELHO
+### BU: SP Expo
+- **Categoria Manutenção São Paulo**: R$ 11.4K
+
+### BU: Live_SP
+- **Categoria Material Produção Live**: R$ 936.2K
+- **Categoria Wood**: R$ 805.8K
+- **Categoria Carpete / Pisos**: R$ 442.9K
+- **Categoria Locação de Equipamentos**: R$ 249.6K
+- **Categoria Comunicação Visual**: R$ 130.8K
+- **Categoria Material Elétrico**: R$ 50.2K
+- **Categoria Logística**: R$ 14.8K
+- **Categoria Mobiliário**: R$ 13.0K
+
+
+## Comprador: MMATIAS
+### BU: Riocentro         
+- **Categoria Manutenção Rio de Janeiro**: R$ 394.6K
+- **Categoria Paisagismo**: R$ 305.4K
+- **Categoria Safety**: R$ 70.2K
+- **Categoria Energia**: R$ 49.7K
+- **Categoria Material de Limpeza**: R$ 28.0K
+- **Categoria IT**: R$ 24.7K
+- **Categoria Marketing**: R$ 13.2K
+- **Categoria Cleaning services**: R$ 10.7K
+
+### BU: Anhembi
+- **Categoria IT**: R$ 19.1K
+
+### BU: Live_SP
+- **Categoria IT**: R$ 134.3K
+
+### BU: Arena
+- **Categoria Manutenção Rio de Janeiro**: R$ 181.8K
+- **Categoria Cleaning services**: R$ 145.0K
+- **Categoria Bulding fire safety**: R$ 25.9K
+- **Categoria Locação de Equipamentos**: R$ 11.1K
+
+### BU: Lagune
+- **Categoria Waste treatment and scrap**: R$ 202.5K
+- **Categoria Manutenção Rio de Janeiro**: R$ 188.0K
+- **Categoria Bulding fire safety**: R$ 161.2K
+- **Categoria Energia**: R$ 26.6K
+- **Categoria Cleaning services**: R$ 22.0K
+- **Categoria IT**: R$ 17.2K
+
+### BU: Exhi_RJ     
+- **Categoria IT**: R$ 88.3K
+
+### BU: Live_RJ
+- **Categoria Cleaning services**: R$ 62.8K
+
+### BU: Holding
+- **Categoria IT**: R$ 249.2K
+- **Categoria Cleaning services**: R$ 231.8K
+- **Categoria Phones & Wi-Fi**: R$ 10.8K
+
+### BU: Exhi_SP
+- **Categoria IT**: R$ 11.0K
+
+
+## Comprador: RLAIA
+### BU: Live_SP
+- **Categoria Operational overhead's management**: R$ 4.2M
+- **Categoria Material Produção Live**: R$ 2.3M
+- **Categoria Locação de Equipamentos**: R$ 2.2M
+- **Categoria Carpete / Pisos**: R$ 2.1M
+- **Categoria Mobiliário**: R$ 2.0M
+- **Categoria Material Elétrico**: R$ 1.3M
+- **Categoria Temporary work**: R$ 1.3M
+- **Categoria Wood**: R$ 1.1M
+
+### BU: Live_RJ
+- **Categoria Operational overhead's management**: R$ 595.1K
+- **Categoria Locação de Equipamentos**: R$ 430.3K
+- **Categoria Mobiliário**: R$ 275.4K
+- **Categoria Energia**: R$ 270.4K
+- **Categoria Marketing**: R$ 75.0K
+- **Categoria Manutenção Rio de Janeiro**: R$ 56.3K
+- **Categoria F&B / Catering**: R$ 47.6K
+- **Categoria Logística**: R$ 45.4K
+
+### BU: Holding
+- **Categoria Recursos Humanos**: R$ 10.0K
+
+
+## Comprador: RSANTOSC
+### BU: Riocentro         
+- **Categoria Manutenção Rio de Janeiro**: R$ 298.8K
+- **Categoria Material Elétrico**: R$ 20.2K
+- **Categoria Locação de Equipamentos**: R$ 10.5K
+
+### BU: Arena
+- **Categoria Energia**: R$ 2.1M
+
+### BU: Lagune
+- **Categoria Manutenção Rio de Janeiro**: R$ 871.5K
+- **Categoria IT**: R$ 134.2K
+- **Categoria Material Elétrico**: R$ 63.2K
+- **Categoria Waste treatment and scrap**: R$ 40.6K
+- **Categoria Bulding fire safety**: R$ 33.4K
+- **Categoria Energia**: R$ 21.1K
+
+### BU: Exhi_RJ     
+- **Categoria Temporary work**: R$ 395.3K
+- **Categoria Safety**: R$ 287.4K
+- **Categoria Cleaning services**: R$ 277.8K
+- **Categoria Marketing**: R$ 239.8K
+- **Categoria Operational overhead's management**: R$ 123.7K
+- **Categoria Locação de Equipamentos**: R$ 109.7K
+- **Categoria IT**: R$ 87.2K
+- **Categoria Bulding fire safety**: R$ 57.8K
+
+### BU: Exhi_SP
+- **Categoria Audiovisual**: R$ 447.5K
+- **Categoria Temporary work**: R$ 335.8K
+- **Categoria Safety**: R$ 157.1K
+- **Categoria Cleaning services**: R$ 142.5K
+- **Categoria Intragroup**: R$ 120.4K
+- **Categoria Logística**: R$ 82.3K
+- **Categoria IT**: R$ 76.0K
+- **Categoria Marketing**: R$ 54.2K
+
+
+## Comprador: Total Geral
+### BU: SP Expo
+- **Categoria Total Geral**: R$ 79.6M
+
+### BU: Riocentro         
+- **Categoria Total Geral**: R$ 49.2M
+
+### BU: Anhembi
+- **Categoria Total Geral**: R$ 46.5M
+
+### BU: Live_SP
+- **Categoria Total Geral**: R$ 34.2M
+
+### BU: SPE Salv
+- **Categoria Total Geral**: R$ 16.6M
+
+### BU: Arena
+- **Categoria Total Geral**: R$ 15.6M
+
+### BU: Lagune
+- **Categoria Total Geral**: R$ 10.1M
+
+### BU: Exhi_RJ     
+- **Categoria Total Geral**: R$ 7.9M
+
+### BU: Santos
+- **Categoria Total Geral**: R$ 6.8M
+
+### BU: Live_RJ
+- **Categoria Total Geral**: R$ 6.5M
+
+### BU: Holding
+- **Categoria Total Geral**: R$ 5.0M
+
+### BU: Exhi_SP
+- **Categoria Total Geral**: R$ 2.1M
+
