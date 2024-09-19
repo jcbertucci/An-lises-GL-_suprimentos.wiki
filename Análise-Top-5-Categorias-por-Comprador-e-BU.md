@@ -1,591 +1,631 @@
-# Análise Top 5 Categorias por Comprador e BU
+## Comprador: Total Geral
+O comprador Total Geral atua em diversas BU's, com um gasto total de R$ 280.1M. Os principais gastos estão concentrados nas BU's como SP Expo, Riocentro          e Anhembi.
+### BU: SP Expo - Total: R$ 79.6M
+Na BU SP Expo, o comprador Total Geral concentra seus gastos em categorias como Total Geral (R$ 79.6M).
+- **Categoria Total Geral**: R$ 79.6M
 
-## Comprador: DIERICH
-### BU: SP Expo
-- **Categoria Manutenção São Paulo**: R$ 330,529.30
-- **Categoria Waste treatment and scrap**: R$ 30,314.24
-- **Categoria Locação de Equipamentos**: R$ 4,977.60
-- **Categoria Intragroup**: R$ 400.00
+### BU: Riocentro          - Total: R$ 49.2M
+Na BU Riocentro         , o comprador Total Geral concentra seus gastos em categorias como Total Geral (R$ 49.2M).
+- **Categoria Total Geral**: R$ 49.2M
 
-### BU: Anhembi
-- **Categoria Manutenção São Paulo**: R$ 11,591,101.26
-- **Categoria Energia**: R$ 9,059,486.71
-- **Categoria Safety**: R$ 5,141,763.77
-- **Categoria Locação de Equipamentos**: R$ 2,242,635.18
-- **Categoria Paisagismo**: R$ 1,243,381.18
-- **Outras Categorias**: R$ 6,800,434.53
+### BU: Anhembi - Total: R$ 46.5M
+Na BU Anhembi, o comprador Total Geral concentra seus gastos em categorias como Total Geral (R$ 46.5M).
+- **Categoria Total Geral**: R$ 46.5M
 
-### BU: Live_SP
-- **Categoria Locação de Equipamentos**: R$ 389,130.00
+### BU: Live_SP - Total: R$ 34.2M
+Na BU Live_SP, o comprador Total Geral concentra seus gastos em categorias como Total Geral (R$ 34.2M).
+- **Categoria Total Geral**: R$ 34.2M
 
-### BU: Santos
-- **Categoria Safety**: R$ 209,250.00
-- **Categoria Manutenção São Paulo**: R$ 139,891.09
-- **Categoria Cleaning services**: R$ 19,200.00
-- **Categoria Locação de Equipamentos**: R$ 2,950.00
-- **Categoria Material Elétrico**: R$ 1,000.40
-- **Outras Categorias**: R$ 504.60
+### BU: SPE Salv - Total: R$ 16.6M
+Na BU SPE Salv, o comprador Total Geral concentra seus gastos em categorias como Total Geral (R$ 16.6M).
+- **Categoria Total Geral**: R$ 16.6M
 
-### BU: Holding
-- **Categoria IT**: R$ 10,417.60
-- **Categoria Marketing**: R$ 650.00
+### BU: Arena - Total: R$ 15.6M
+Na BU Arena, o comprador Total Geral concentra seus gastos em categorias como Total Geral (R$ 15.6M).
+- **Categoria Total Geral**: R$ 15.6M
 
+### BU: Lagune - Total: R$ 10.1M
+Na BU Lagune, o comprador Total Geral concentra seus gastos em categorias como Total Geral (R$ 10.1M).
+- **Categoria Total Geral**: R$ 10.1M
+
+### BU: Exhi_RJ      - Total: R$ 7.9M
+Na BU Exhi_RJ     , o comprador Total Geral concentra seus gastos em categorias como Total Geral (R$ 7.9M).
+- **Categoria Total Geral**: R$ 7.9M
+
+### BU: Santos - Total: R$ 6.8M
+Na BU Santos, o comprador Total Geral concentra seus gastos em categorias como Total Geral (R$ 6.8M).
+- **Categoria Total Geral**: R$ 6.8M
+
+### BU: Live_RJ - Total: R$ 6.5M
+Na BU Live_RJ, o comprador Total Geral concentra seus gastos em categorias como Total Geral (R$ 6.5M).
+- **Categoria Total Geral**: R$ 6.5M
+
+### BU: Holding - Total: R$ 5.0M
+Na BU Holding, o comprador Total Geral concentra seus gastos em categorias como Total Geral (R$ 5.0M).
+- **Categoria Total Geral**: R$ 5.0M
+
+### BU: Exhi_SP - Total: R$ 2.1M
+Na BU Exhi_SP, o comprador Total Geral concentra seus gastos em categorias como Total Geral (R$ 2.1M).
+- **Categoria Total Geral**: R$ 2.1M
 
 ## Comprador: DSANTOS
-### BU: SP Expo
-- **Categoria Energia**: R$ 33,960,417.98
-- **Categoria Manutenção São Paulo**: R$ 21,570,149.62
-- **Categoria Safety**: R$ 10,245,464.79
-- **Categoria Locação de Equipamentos**: R$ 2,222,910.69
-- **Categoria Paisagismo**: R$ 1,583,269.91
-- **Outras Categorias**: R$ 5,266,891.51
+O comprador DSANTOS atua em diversas BU's, com um gasto total de R$ 106.1M. Os principais gastos estão concentrados nas BU's como SP Expo, Anhembi e Santos.
+### BU: SP Expo - Total: R$ 74.8M
+Na BU SP Expo, o comprador DSANTOS concentra seus gastos em categorias como Energia (R$ 34.0M), Manutenção São Paulo (R$ 21.6M), Safety (R$ 10.2M).
+- **Categoria Energia**: R$ 34.0M
+- **Categoria Manutenção São Paulo**: R$ 21.6M
+- **Categoria Safety**: R$ 10.2M
+- **Categoria Locação de Equipamentos**: R$ 2.2M
+- **Categoria Paisagismo**: R$ 1.6M
+- **Categoria Cleaning services**: R$ 1.4M
+- **Categoria Material Elétrico**: R$ 958.8K
+- **Categoria Administrativo**: R$ 549.8K
 
-### BU: Riocentro         
-- **Categoria Safety**: R$ 2,521,770.04
-- **Categoria Energia**: R$ 333,087.45
-- **Categoria Manutenção Rio de Janeiro**: R$ 204,517.02
-- **Categoria IT**: R$ 184,776.20
-- **Categoria Marketing**: R$ 125,233.66
-- **Outras Categorias**: R$ 12,328.42
+### BU: Anhembi - Total: R$ 9.3M
+Na BU Anhembi, o comprador DSANTOS concentra seus gastos em categorias como Manutenção São Paulo (R$ 5.6M), Energia (R$ 2.0M), Safety (R$ 824.3K).
+- **Categoria Manutenção São Paulo**: R$ 5.6M
+- **Categoria Energia**: R$ 2.0M
+- **Categoria Safety**: R$ 824.3K
+- **Categoria Paisagismo**: R$ 281.0K
+- **Categoria Cleaning services**: R$ 114.9K
+- **Categoria Intragroup**: R$ 81.1K
+- **Categoria Locação de Equipamentos**: R$ 78.3K
+- **Categoria Bulding fire safety**: R$ 50.6K
 
-### BU: Anhembi
-- **Categoria Manutenção São Paulo**: R$ 5,579,995.62
-- **Categoria Energia**: R$ 2,043,988.57
-- **Categoria Safety**: R$ 824,346.08
-- **Categoria Paisagismo**: R$ 280,952.00
-- **Categoria Cleaning services**: R$ 114,850.05
-- **Outras Categorias**: R$ 438,098.80
+### BU: Santos - Total: R$ 6.2M
+Na BU Santos, o comprador DSANTOS concentra seus gastos em categorias como Manutenção São Paulo (R$ 2.8M), Energia (R$ 1.4M), Safety (R$ 911.3K).
+- **Categoria Manutenção São Paulo**: R$ 2.8M
+- **Categoria Energia**: R$ 1.4M
+- **Categoria Safety**: R$ 911.3K
+- **Categoria Cleaning services**: R$ 335.2K
+- **Categoria Locação de Equipamentos**: R$ 166.8K
+- **Categoria Marketing**: R$ 159.3K
+- **Categoria Material Elétrico**: R$ 83.0K
+- **Categoria Bulding fire safety**: R$ 70.7K
 
-### BU: Live_SP
-- **Categoria Safety**: R$ 1,652,134.00
-- **Categoria Operational overhead's management**: R$ 660,168.83
-- **Categoria Wood**: R$ 440,556.42
-- **Categoria Material Elétrico**: R$ 418,341.84
-- **Categoria Manutenção São Paulo**: R$ 266,638.11
-- **Outras Categorias**: R$ 1,279,888.43
+### BU: Live_SP - Total: R$ 4.7M
+Na BU Live_SP, o comprador DSANTOS concentra seus gastos em categorias como Safety (R$ 1.7M), Operational overhead's management (R$ 660.2K), Wood (R$ 440.6K).
+- **Categoria Safety**: R$ 1.7M
+- **Categoria Operational overhead's management**: R$ 660.2K
+- **Categoria Wood**: R$ 440.6K
+- **Categoria Material Elétrico**: R$ 418.3K
+- **Categoria Manutenção São Paulo**: R$ 266.6K
+- **Categoria Administrativo**: R$ 260.2K
+- **Categoria Mobiliário**: R$ 246.2K
+- **Categoria Material Produção Live**: R$ 195.6K
 
-### BU: SPE Salv
-- **Categoria Manutenção Salvador**: R$ 863,909.51
-- **Categoria Safety**: R$ 861,831.82
-- **Categoria Cleaning services**: R$ 355,801.27
-- **Categoria Manutenção São Paulo**: R$ 295,968.17
-- **Categoria Locação de Equipamentos**: R$ 222,212.77
-- **Outras Categorias**: R$ 113,180.27
+### BU: Riocentro          - Total: R$ 3.4M
+Na BU Riocentro         , o comprador DSANTOS concentra seus gastos em categorias como Safety (R$ 2.5M), Energia (R$ 333.1K), Manutenção Rio de Janeiro (R$ 204.5K).
+- **Categoria Safety**: R$ 2.5M
+- **Categoria Energia**: R$ 333.1K
+- **Categoria Manutenção Rio de Janeiro**: R$ 204.5K
+- **Categoria IT**: R$ 184.8K
+- **Categoria Marketing**: R$ 125.2K
+- **Categoria Locação de Equipamentos**: R$ 11.8K
 
-### BU: Arena
-- **Categoria Safety**: R$ 1,329,433.97
-- **Categoria Manutenção Rio de Janeiro**: R$ 117,905.41
+### BU: SPE Salv - Total: R$ 2.7M
+Na BU SPE Salv, o comprador DSANTOS concentra seus gastos em categorias como Manutenção Salvador (R$ 863.9K), Safety (R$ 861.8K), Cleaning services (R$ 355.8K).
+- **Categoria Manutenção Salvador**: R$ 863.9K
+- **Categoria Safety**: R$ 861.8K
+- **Categoria Cleaning services**: R$ 355.8K
+- **Categoria Manutenção São Paulo**: R$ 296.0K
+- **Categoria Locação de Equipamentos**: R$ 222.2K
+- **Categoria Energia**: R$ 68.4K
+- **Categoria Multi technologies**: R$ 37.8K
 
-### BU: Lagune
-- **Categoria Safety**: R$ 1,693,115.59
-- **Categoria Manutenção Rio de Janeiro**: R$ 87,087.47
-- **Categoria Energia**: R$ 10,071.47
-- **Categoria IT**: R$ 5,859.76
+### BU: Lagune - Total: R$ 1.8M
+Na BU Lagune, o comprador DSANTOS concentra seus gastos em categorias como Safety (R$ 1.7M), Manutenção Rio de Janeiro (R$ 87.1K), Energia (R$ 10.1K).
+- **Categoria Safety**: R$ 1.7M
+- **Categoria Manutenção Rio de Janeiro**: R$ 87.1K
+- **Categoria Energia**: R$ 10.1K
 
-### BU: Exhi_RJ     
-- **Categoria Cleaning services**: R$ 8,500.00
-- **Categoria IT**: R$ 2,500.00
+### BU: Arena - Total: R$ 1.4M
+Na BU Arena, o comprador DSANTOS concentra seus gastos em categorias como Safety (R$ 1.3M), Manutenção Rio de Janeiro (R$ 117.9K).
+- **Categoria Safety**: R$ 1.3M
+- **Categoria Manutenção Rio de Janeiro**: R$ 117.9K
 
-### BU: Santos
-- **Categoria Manutenção São Paulo**: R$ 2,833,822.57
-- **Categoria Energia**: R$ 1,436,405.23
-- **Categoria Safety**: R$ 911,315.00
-- **Categoria Cleaning services**: R$ 335,214.00
-- **Categoria Locação de Equipamentos**: R$ 166,803.78
-- **Outras Categorias**: R$ 470,223.17
+### BU: Live_RJ - Total: R$ 918.4K
+Na BU Live_RJ, o comprador DSANTOS concentra seus gastos em categorias como Safety (R$ 854.7K), Manutenção Rio de Janeiro (R$ 19.0K), Locação de Equipamentos (R$ 18.5K).
+- **Categoria Safety**: R$ 854.7K
+- **Categoria Manutenção Rio de Janeiro**: R$ 19.0K
+- **Categoria Locação de Equipamentos**: R$ 18.5K
 
-### BU: Live_RJ
-- **Categoria Safety**: R$ 854,659.67
-- **Categoria Manutenção Rio de Janeiro**: R$ 19,010.00
-- **Categoria Locação de Equipamentos**: R$ 18,472.00
-- **Categoria Bulding fire safety**: R$ 9,999.00
-- **Categoria Material Produção Live**: R$ 9,000.00
-- **Outras Categorias**: R$ 7,300.00
+### BU: Holding - Total: R$ 736.2K
+Na BU Holding, o comprador DSANTOS concentra seus gastos em categorias como Mobiliário (R$ 274.4K), IT (R$ 213.5K), EPI (R$ 85.2K).
+- **Categoria Mobiliário**: R$ 274.4K
+- **Categoria IT**: R$ 213.5K
+- **Categoria EPI**: R$ 85.2K
+- **Categoria Multi technologies**: R$ 64.5K
+- **Categoria F&B / Catering**: R$ 34.0K
+- **Categoria Marketing**: R$ 29.9K
+- **Categoria Audiovisual**: R$ 12.6K
+- **Categoria Material de Escritório**: R$ 11.5K
 
-### BU: Holding
-- **Categoria Mobiliário**: R$ 274,433.21
-- **Categoria IT**: R$ 213,538.16
-- **Categoria EPI**: R$ 85,160.00
-- **Categoria Multi technologies**: R$ 64,550.00
-- **Categoria F&B / Catering**: R$ 34,000.00
-- **Outras Categorias**: R$ 64,519.82
-
-### BU: Exhi_SP
-- **Categoria F&B / Catering**: R$ 60,798.65
-- **Categoria IT**: R$ 10,296.23
-- **Categoria Administrativo**: R$ 2,584.88
-- **Categoria Marketing**: R$ 500.00
-
-
-## Comprador: EFERREIRA
-### BU: SPE Salv
-- **Categoria Manutenção Salvador**: R$ 5,078,304.99
-- **Categoria Safety**: R$ 2,460,204.00
-- **Categoria Multi technologies**: R$ 1,198,895.45
-- **Categoria Cleaning services**: R$ 895,541.86
-- **Categoria Locação de Equipamentos**: R$ 528,880.14
-- **Outras Categorias**: R$ 1,587,761.43
-
-### BU: Holding
-- **Categoria Material de Escritório**: R$ 3,203.70
-
-
-## Comprador: FCAMARGO
-### BU: SP Expo
-- **Categoria Intragroup**: R$ 6,453.02
-
-### BU: Riocentro         
-- **Categoria Manutenção Rio de Janeiro**: R$ 12,060,177.77
-- **Categoria Material Elétrico**: R$ 912,303.32
-- **Categoria Cleaning services**: R$ 572,362.76
-- **Categoria Waste treatment and scrap**: R$ 549,536.85
-- **Categoria Material Produção Live**: R$ 420,323.06
-- **Outras Categorias**: R$ 1,440,633.75
-
-### BU: SPE Salv
-- **Categoria Manutenção Salvador**: R$ 680,548.78
-- **Categoria Material Elétrico**: R$ 650,241.37
-- **Categoria Marketing**: R$ 98,821.24
-- **Categoria F&B / Catering**: R$ 62,855.95
-- **Categoria Locação de Equipamentos**: R$ 30,200.00
-- **Outras Categorias**: R$ 29,597.98
-
-### BU: Arena
-- **Categoria Manutenção Rio de Janeiro**: R$ 6,289,560.35
-- **Categoria Manutenção São Paulo**: R$ 256,297.06
-- **Categoria Material Elétrico**: R$ 175,239.35
-- **Categoria Energia**: R$ 110,781.93
-- **Categoria Mobiliário**: R$ 86,521.01
-- **Outras Categorias**: R$ 321,087.81
-
-### BU: Lagune
-- **Categoria Manutenção Rio de Janeiro**: R$ 1,544,007.03
-- **Categoria Temporary work**: R$ 440,777.87
-- **Categoria Mobiliário**: R$ 424,504.92
-- **Categoria Cleaning services**: R$ 181,830.00
-- **Categoria Energia**: R$ 119,996.33
-- **Outras Categorias**: R$ 230,859.71
-
-### BU: Holding
-- **Categoria IT**: R$ 331,515.60
-- **Categoria Manutenção Rio de Janeiro**: R$ 22,220.00
-- **Categoria Bulding fire safety**: R$ 6,732.00
-- **Categoria Material Elétrico**: R$ 6,217.43
-- **Categoria Financeiro**: R$ 2,350.00
+### BU: Exhi_SP - Total: R$ 74.2K
+Na BU Exhi_SP, o comprador DSANTOS concentra seus gastos em categorias como F&B / Catering (R$ 60.8K), IT (R$ 10.3K).
+- **Categoria F&B / Catering**: R$ 60.8K
+- **Categoria IT**: R$ 10.3K
 
 
-## Comprador: IAUGUSTO
-### BU: SP Expo
-- **Categoria Jurídico**: R$ 273,000.60
-- **Categoria Financeiro**: R$ 236,345.20
-- **Categoria Administrativo**: R$ 55,575.89
-- **Categoria Travel**: R$ 26,942.28
-- **Categoria Energia**: R$ 10,380.00
-- **Outras Categorias**: R$ 6,293.52
+## Comprador: DIERICH
+O comprador DIERICH atua em diversas BU's, com um gasto total de R$ 37.2M. Os principais gastos estão concentrados nas BU's como Anhembi, Live_SP e Santos.
+### BU: Anhembi - Total: R$ 36.1M
+Na BU Anhembi, o comprador DIERICH concentra seus gastos em categorias como Manutenção São Paulo (R$ 11.6M), Energia (R$ 9.1M), Safety (R$ 5.1M).
+- **Categoria Manutenção São Paulo**: R$ 11.6M
+- **Categoria Energia**: R$ 9.1M
+- **Categoria Safety**: R$ 5.1M
+- **Categoria Locação de Equipamentos**: R$ 2.2M
+- **Categoria Paisagismo**: R$ 1.2M
+- **Categoria Cleaning services**: R$ 715.9K
+- **Categoria Administrativo**: R$ 708.9K
+- **Categoria Intragroup**: R$ 619.6K
 
-### BU: Riocentro         
-- **Categoria Jurídico**: R$ 2,007,783.59
-- **Categoria Financeiro**: R$ 161,473.04
-- **Categoria Manutenção Rio de Janeiro**: R$ 78,740.59
-- **Categoria Energia**: R$ 47,300.00
-- **Categoria Travel**: R$ 38,540.60
-- **Outras Categorias**: R$ 120,324.51
+### BU: Live_SP - Total: R$ 389.1K
+Na BU Live_SP, o comprador DIERICH concentra seus gastos em categorias como Locação de Equipamentos (R$ 389.1K).
+- **Categoria Locação de Equipamentos**: R$ 389.1K
 
-### BU: Anhembi
-- **Categoria Jurídico**: R$ 336,771.37
-- **Categoria Financeiro**: R$ 86,557.16
-- **Categoria Travel**: R$ 11,192.59
-- **Categoria Manutenção São Paulo**: R$ 5,000.00
+### BU: Santos - Total: R$ 372.8K
+Na BU Santos, o comprador DIERICH concentra seus gastos em categorias como Safety (R$ 209.2K), Manutenção São Paulo (R$ 139.9K), Cleaning services (R$ 19.2K).
+- **Categoria Safety**: R$ 209.2K
+- **Categoria Manutenção São Paulo**: R$ 139.9K
+- **Categoria Cleaning services**: R$ 19.2K
 
-### BU: Live_SP
-- **Categoria Operational overhead's management**: R$ 626,734.54
-- **Categoria Jurídico**: R$ 406,864.23
-- **Categoria Financeiro**: R$ 351,995.00
-- **Categoria Locação de Equipamentos**: R$ 322,443.82
-- **Categoria Logística**: R$ 285,755.11
-- **Outras Categorias**: R$ 926,910.48
+### BU: SP Expo - Total: R$ 366.2K
+Na BU SP Expo, o comprador DIERICH concentra seus gastos em categorias como Manutenção São Paulo (R$ 330.5K), Waste treatment and scrap (R$ 30.3K).
+- **Categoria Manutenção São Paulo**: R$ 330.5K
+- **Categoria Waste treatment and scrap**: R$ 30.3K
 
-### BU: SPE Salv
-- **Categoria Financeiro**: R$ 185,614.06
-- **Categoria Jurídico**: R$ 46,605.26
-- **Categoria Manutenção Salvador**: R$ 30,412.48
-- **Categoria Travel**: R$ 27,071.37
-- **Categoria Intragroup**: R$ 15,522.00
-- **Outras Categorias**: R$ 3,177.20
-
-### BU: Arena
-- **Categoria Jurídico**: R$ 309,597.16
-- **Categoria Cleaning services**: R$ 298,004.29
-- **Categoria Temporary work**: R$ 120,000.00
-- **Categoria Marketing**: R$ 90,049.90
-- **Categoria Travel**: R$ 53,349.76
-- **Outras Categorias**: R$ 101,979.91
-
-### BU: Lagune
-- **Categoria F&B / Catering**: R$ 613,153.37
-- **Categoria Cleaning services**: R$ 199,373.75
-- **Categoria IT**: R$ 112,387.16
-- **Categoria Financeiro**: R$ 84,587.77
-- **Categoria Jurídico**: R$ 84,465.00
-- **Outras Categorias**: R$ 296,846.05
-
-### BU: Exhi_RJ     
-- **Categoria Marketing**: R$ 2,057,089.08
-- **Categoria Intragroup**: R$ 1,207,693.60
-- **Categoria Financeiro**: R$ 983,020.00
-- **Categoria Jurídico**: R$ 326,972.43
-- **Categoria Material Elétrico**: R$ 287,220.00
-- **Outras Categorias**: R$ 1,340,265.14
-
-### BU: Santos
-- **Categoria Jurídico**: R$ 58,365.00
-- **Categoria Travel**: R$ 2,082.00
-- **Categoria Financeiro**: R$ 800.31
-
-### BU: Live_RJ
-- **Categoria Locação de Equipamentos**: R$ 1,133,274.55
-- **Categoria Energia**: R$ 1,027,523.60
-- **Categoria Material Produção Live**: R$ 252,840.50
-- **Categoria Temporary work**: R$ 183,908.18
-- **Categoria Operational overhead's management**: R$ 171,926.00
-- **Outras Categorias**: R$ 773,044.15
-
-### BU: Holding
-- **Categoria Marketing**: R$ 1,000,341.83
-- **Categoria Jurídico**: R$ 728,027.09
-- **Categoria Cleaning services**: R$ 562,495.56
-- **Categoria Financeiro**: R$ 222,276.52
-- **Categoria Travel**: R$ 201,618.48
-- **Outras Categorias**: R$ 510,245.16
-
-### BU: Exhi_SP
-- **Categoria Marketing**: R$ 343,237.09
-- **Categoria Travel**: R$ 150,466.33
-- **Categoria F&B / Catering**: R$ 10,131.00
-- **Categoria Locação de Equipamentos**: R$ 6,800.00
-- **Categoria Administrativo**: R$ 925.12
-- **Outras Categorias**: R$ 44.54
+### BU: Holding - Total: R$ 11.1K
+Na BU Holding, o comprador DIERICH concentra seus gastos em categorias como IT (R$ 10.4K).
+- **Categoria IT**: R$ 10.4K
 
 
 ## Comprador: JBERTUCCI
-### BU: SP Expo
-- **Categoria Energia**: R$ 62,877.27
+O comprador JBERTUCCI atua em diversas BU's, com um gasto total de R$ 32.2M. Os principais gastos estão concentrados nas BU's como Riocentro         , Arena e Lagune.
+### BU: Riocentro          - Total: R$ 26.2M
+Na BU Riocentro         , o comprador JBERTUCCI concentra seus gastos em categorias como Manutenção Rio de Janeiro (R$ 23.1M), Cleaning services (R$ 1.6M), Bulding fire safety (R$ 641.9K).
+- **Categoria Manutenção Rio de Janeiro**: R$ 23.1M
+- **Categoria Cleaning services**: R$ 1.6M
+- **Categoria Bulding fire safety**: R$ 641.9K
+- **Categoria Safety**: R$ 149.9K
+- **Categoria Locação de Veículo Elétrico**: R$ 146.4K
+- **Categoria Energia**: R$ 119.1K
+- **Categoria Material Elétrico**: R$ 117.0K
+- **Categoria Jurídico**: R$ 76.0K
 
-### BU: Riocentro         
-- **Categoria Manutenção Rio de Janeiro**: R$ 23,125,261.94
-- **Categoria Cleaning services**: R$ 1,605,113.01
-- **Categoria Bulding fire safety**: R$ 641,896.18
-- **Categoria Safety**: R$ 149,878.04
-- **Categoria Locação de Veículo Elétrico**: R$ 146,400.00
-- **Outras Categorias**: R$ 514,485.00
+### BU: Arena - Total: R$ 3.5M
+Na BU Arena, o comprador JBERTUCCI concentra seus gastos em categorias como Manutenção Rio de Janeiro (R$ 2.7M), Carpete / Pisos (R$ 405.0K), Bulding fire safety (R$ 149.3K).
+- **Categoria Manutenção Rio de Janeiro**: R$ 2.7M
+- **Categoria Carpete / Pisos**: R$ 405.0K
+- **Categoria Bulding fire safety**: R$ 149.3K
+- **Categoria Multi technologies**: R$ 93.3K
+- **Categoria Material Elétrico**: R$ 41.5K
 
-### BU: Anhembi
-- **Categoria Marketing**: R$ 950.00
+### BU: Lagune - Total: R$ 2.2M
+Na BU Lagune, o comprador JBERTUCCI concentra seus gastos em categorias como Manutenção Rio de Janeiro (R$ 1.3M), IT (R$ 386.5K), Material Elétrico (R$ 113.4K).
+- **Categoria Manutenção Rio de Janeiro**: R$ 1.3M
+- **Categoria IT**: R$ 386.5K
+- **Categoria Material Elétrico**: R$ 113.4K
+- **Categoria Bulding fire safety**: R$ 95.8K
+- **Categoria Cleaning services**: R$ 69.1K
+- **Categoria Travel**: R$ 67.4K
+- **Categoria Energia**: R$ 61.2K
+- **Categoria F&B / Catering**: R$ 52.1K
 
-### BU: Live_SP
-- **Categoria Manutenção São Paulo**: R$ 11,522.04
-- **Categoria Marketing**: R$ 760.00
+### BU: SPE Salv - Total: R$ 259.9K
+Na BU SPE Salv, o comprador JBERTUCCI concentra seus gastos em categorias como Manutenção Salvador (R$ 255.2K).
+- **Categoria Manutenção Salvador**: R$ 255.2K
 
-### BU: SPE Salv
-- **Categoria Manutenção Salvador**: R$ 255,163.13
-- **Categoria Material Elétrico**: R$ 4,710.94
+### BU: SP Expo - Total: R$ 62.9K
+Na BU SP Expo, o comprador JBERTUCCI concentra seus gastos em categorias como Energia (R$ 62.9K).
+- **Categoria Energia**: R$ 62.9K
 
-### BU: Arena
-- **Categoria Manutenção Rio de Janeiro**: R$ 2,743,960.63
-- **Categoria Carpete / Pisos**: R$ 405,000.00
-- **Categoria Bulding fire safety**: R$ 149,336.21
-- **Categoria Multi technologies**: R$ 93,267.50
-- **Categoria Material Elétrico**: R$ 41,517.86
-- **Outras Categorias**: R$ 33,264.80
+### BU: Holding - Total: R$ 44.3K
+Na BU Holding, o comprador JBERTUCCI concentra seus gastos em categorias como Marketing (R$ 39.9K).
+- **Categoria Marketing**: R$ 39.9K
 
-### BU: Lagune
-- **Categoria Manutenção Rio de Janeiro**: R$ 1,254,196.72
-- **Categoria IT**: R$ 386,483.20
-- **Categoria Material Elétrico**: R$ 113,445.17
-- **Categoria Bulding fire safety**: R$ 95,845.78
-- **Categoria Cleaning services**: R$ 69,125.00
-- **Outras Categorias**: R$ 269,317.01
-
-### BU: Exhi_RJ     
-- **Categoria Marketing**: R$ 290.00
-
-### BU: Live_RJ
-- **Categoria Energia**: R$ 6,640.00
-- **Categoria Material Elétrico**: R$ 4,579.53
-- **Categoria Cleaning services**: R$ 502.24
-
-### BU: Holding
-- **Categoria Marketing**: R$ 39,917.00
-- **Categoria IT**: R$ 3,604.00
-- **Categoria EPI**: R$ 469.00
-- **Categoria Material de Escritório**: R$ 267.01
-
-### BU: Exhi_SP
-- **Categoria Marketing**: R$ 790.00
+### BU: Live_SP - Total: R$ 12.3K
+Na BU Live_SP, o comprador JBERTUCCI concentra seus gastos em categorias como Manutenção São Paulo (R$ 11.5K).
+- **Categoria Manutenção São Paulo**: R$ 11.5K
 
 
-## Comprador: JCARVALHO
-### BU: SP Expo
-- **Categoria Manutenção São Paulo**: R$ 462,127.70
-- **Categoria Energia**: R$ 161,673.50
-- **Categoria Locação de Equipamentos**: R$ 71,948.01
-- **Categoria Material Elétrico**: R$ 48,875.88
-- **Categoria EPI**: R$ 13,423.00
-- **Outras Categorias**: R$ 30,362.56
+## Comprador: FCAMARGO
+O comprador FCAMARGO atua em diversas BU's, com um gasto total de R$ 28.1M. Os principais gastos estão concentrados nas BU's como Riocentro         , Arena e Lagune.
+### BU: Riocentro          - Total: R$ 16.0M
+Na BU Riocentro         , o comprador FCAMARGO concentra seus gastos em categorias como Manutenção Rio de Janeiro (R$ 12.1M), Material Elétrico (R$ 912.3K), Cleaning services (R$ 572.4K).
+- **Categoria Manutenção Rio de Janeiro**: R$ 12.1M
+- **Categoria Material Elétrico**: R$ 912.3K
+- **Categoria Cleaning services**: R$ 572.4K
+- **Categoria Waste treatment and scrap**: R$ 549.5K
+- **Categoria Material Produção Live**: R$ 420.3K
+- **Categoria Energia**: R$ 324.2K
+- **Categoria Bulding fire safety**: R$ 315.8K
+- **Categoria Locação de Veículo Elétrico**: R$ 295.2K
 
-### BU: Anhembi
-- **Categoria Manutenção São Paulo**: R$ 265,524.15
-- **Categoria Material Elétrico**: R$ 259,336.22
-- **Categoria Material de Limpeza**: R$ 68,195.83
-- **Categoria Energia**: R$ 4,659.29
-- **Categoria EPI**: R$ 4,601.88
-- **Outras Categorias**: R$ 2,649.30
+### BU: Arena - Total: R$ 7.2M
+Na BU Arena, o comprador FCAMARGO concentra seus gastos em categorias como Manutenção Rio de Janeiro (R$ 6.3M), Manutenção São Paulo (R$ 256.3K), Material Elétrico (R$ 175.2K).
+- **Categoria Manutenção Rio de Janeiro**: R$ 6.3M
+- **Categoria Manutenção São Paulo**: R$ 256.3K
+- **Categoria Material Elétrico**: R$ 175.2K
+- **Categoria Energia**: R$ 110.8K
+- **Categoria Mobiliário**: R$ 86.5K
+- **Categoria Bulding fire safety**: R$ 86.4K
+- **Categoria Locação de Equipamentos**: R$ 62.7K
+- **Categoria Wood**: R$ 45.5K
 
-### BU: Live_SP
-- **Categoria Recursos Humanos**: R$ 46,449.79
-- **Categoria Material Produção Live**: R$ 32,301.30
-- **Categoria Mobiliário**: R$ 24,408.00
-- **Categoria Audiovisual**: R$ 12,080.00
-- **Categoria Manutenção São Paulo**: R$ 4,054.30
-- **Outras Categorias**: R$ 2,846.92
+### BU: Lagune - Total: R$ 2.9M
+Na BU Lagune, o comprador FCAMARGO concentra seus gastos em categorias como Manutenção Rio de Janeiro (R$ 1.5M), Temporary work (R$ 440.8K), Mobiliário (R$ 424.5K).
+- **Categoria Manutenção Rio de Janeiro**: R$ 1.5M
+- **Categoria Temporary work**: R$ 440.8K
+- **Categoria Mobiliário**: R$ 424.5K
+- **Categoria Cleaning services**: R$ 181.8K
+- **Categoria Energia**: R$ 120.0K
+- **Categoria Bulding fire safety**: R$ 89.6K
+- **Categoria Material Elétrico**: R$ 52.7K
+- **Categoria Marketing**: R$ 30.2K
 
-### BU: Santos
-- **Categoria Manutenção São Paulo**: R$ 85,860.58
-- **Categoria Material Elétrico**: R$ 5,838.19
-- **Categoria EPI**: R$ 4,815.03
-- **Categoria Bulding fire safety**: R$ 3,785.00
-- **Categoria Locação de Equipamentos**: R$ 472.00
+### BU: SPE Salv - Total: R$ 1.6M
+Na BU SPE Salv, o comprador FCAMARGO concentra seus gastos em categorias como Manutenção Salvador (R$ 680.5K), Material Elétrico (R$ 650.2K), Marketing (R$ 98.8K).
+- **Categoria Manutenção Salvador**: R$ 680.5K
+- **Categoria Material Elétrico**: R$ 650.2K
+- **Categoria Marketing**: R$ 98.8K
+- **Categoria F&B / Catering**: R$ 62.9K
+- **Categoria Locação de Equipamentos**: R$ 30.2K
+- **Categoria Paisagismo**: R$ 13.9K
 
-### BU: Live_RJ
-- **Categoria Mobiliário**: R$ 1,450.00
-
-### BU: Holding
-- **Categoria Recursos Humanos**: R$ 71,943.04
-- **Categoria Material de Limpeza**: R$ 13,050.00
-- **Categoria Jurídico**: R$ 3,975.00
-- **Categoria F&B / Catering**: R$ 2,885.00
-- **Categoria Intragroup**: R$ 1,547.00
-
-
-## Comprador: JMARTINS
-### BU: SP Expo
-- **Categoria Manutenção São Paulo**: R$ 827,255.66
-- **Categoria Marketing**: R$ 636,550.00
-- **Categoria Energia**: R$ 285,637.86
-- **Categoria Material Elétrico**: R$ 128,644.58
-- **Categoria Locação de Equipamentos**: R$ 104,000.00
-- **Outras Categorias**: R$ 20,821.88
-
-### BU: Santos
-- **Categoria Manutenção São Paulo**: R$ 23,737.23
-- **Categoria Locação de Equipamentos**: R$ 1,200.00
-- **Categoria Bulding fire safety**: R$ 359.00
+### BU: Holding - Total: R$ 369.0K
+Na BU Holding, o comprador FCAMARGO concentra seus gastos em categorias como IT (R$ 331.5K), Manutenção Rio de Janeiro (R$ 22.2K).
+- **Categoria IT**: R$ 331.5K
+- **Categoria Manutenção Rio de Janeiro**: R$ 22.2K
 
 
-## Comprador: JQUADROS
-### BU: SP Expo
-- **Categoria Manutenção São Paulo**: R$ 802,620.88
-- **Categoria Material Elétrico**: R$ 19,321.77
-- **Categoria Locação de Equipamentos**: R$ 9,800.00
-- **Categoria Material de Limpeza**: R$ 6,262.56
-- **Categoria Material de Escritório**: R$ 1,983.64
+## Comprador: IAUGUSTO
+O comprador IAUGUSTO atua em diversas BU's, com um gasto total de R$ 22.6M. Os principais gastos estão concentrados nas BU's como Exhi_RJ     , Live_RJ e Holding.
+### BU: Exhi_RJ      - Total: R$ 6.2M
+Na BU Exhi_RJ     , o comprador IAUGUSTO concentra seus gastos em categorias como Marketing (R$ 2.1M), Intragroup (R$ 1.2M), Financeiro (R$ 983.0K).
+- **Categoria Marketing**: R$ 2.1M
+- **Categoria Intragroup**: R$ 1.2M
+- **Categoria Financeiro**: R$ 983.0K
+- **Categoria Jurídico**: R$ 327.0K
+- **Categoria Material Elétrico**: R$ 287.2K
+- **Categoria Temporary work**: R$ 279.5K
+- **Categoria Travel**: R$ 155.1K
+- **Categoria Audiovisual**: R$ 150.4K
 
-### BU: Live_SP
-- **Categoria Material Produção Live**: R$ 995,027.70
-- **Categoria Carpete / Pisos**: R$ 986,914.04
-- **Categoria Wood**: R$ 763,121.18
-- **Categoria Material Elétrico**: R$ 266,046.11
-- **Categoria Comunicação Visual**: R$ 94,497.46
-- **Outras Categorias**: R$ 140,704.39
+### BU: Live_RJ - Total: R$ 3.5M
+Na BU Live_RJ, o comprador IAUGUSTO concentra seus gastos em categorias como Locação de Equipamentos (R$ 1.1M), Energia (R$ 1.0M), Material Produção Live (R$ 252.8K).
+- **Categoria Locação de Equipamentos**: R$ 1.1M
+- **Categoria Energia**: R$ 1.0M
+- **Categoria Material Produção Live**: R$ 252.8K
+- **Categoria Temporary work**: R$ 183.9K
+- **Categoria Operational overhead's management**: R$ 171.9K
+- **Categoria Cleaning services**: R$ 105.0K
+- **Categoria Audiovisual**: R$ 103.2K
+- **Categoria Financeiro**: R$ 99.6K
 
-### BU: Santos
-- **Categoria Manutenção São Paulo**: R$ 72,632.92
-- **Categoria Bulding fire safety**: R$ 6,390.00
-- **Categoria Locação de Equipamentos**: R$ 530.00
+### BU: Holding - Total: R$ 3.2M
+Na BU Holding, o comprador IAUGUSTO concentra seus gastos em categorias como Marketing (R$ 1.0M), Jurídico (R$ 728.0K), Cleaning services (R$ 562.5K).
+- **Categoria Marketing**: R$ 1.0M
+- **Categoria Jurídico**: R$ 728.0K
+- **Categoria Cleaning services**: R$ 562.5K
+- **Categoria Financeiro**: R$ 222.3K
+- **Categoria Travel**: R$ 201.6K
+- **Categoria Phones & Wi-Fi**: R$ 180.7K
+- **Categoria IT**: R$ 144.9K
+- **Categoria Administrativo**: R$ 68.2K
 
+### BU: Live_SP - Total: R$ 2.9M
+Na BU Live_SP, o comprador IAUGUSTO concentra seus gastos em categorias como Operational overhead's management (R$ 626.7K), Jurídico (R$ 406.9K), Financeiro (R$ 352.0K).
+- **Categoria Operational overhead's management**: R$ 626.7K
+- **Categoria Jurídico**: R$ 406.9K
+- **Categoria Financeiro**: R$ 352.0K
+- **Categoria Locação de Equipamentos**: R$ 322.4K
+- **Categoria Logística**: R$ 285.8K
+- **Categoria Travel**: R$ 177.3K
+- **Categoria IT**: R$ 144.2K
+- **Categoria Administrativo**: R$ 130.6K
 
-## Comprador: LCOELHO
-### BU: SP Expo
-- **Categoria Manutenção São Paulo**: R$ 11,390.01
+### BU: Riocentro          - Total: R$ 2.5M
+Na BU Riocentro         , o comprador IAUGUSTO concentra seus gastos em categorias como Jurídico (R$ 2.0M), Financeiro (R$ 161.5K), Manutenção Rio de Janeiro (R$ 78.7K).
+- **Categoria Jurídico**: R$ 2.0M
+- **Categoria Financeiro**: R$ 161.5K
+- **Categoria Manutenção Rio de Janeiro**: R$ 78.7K
+- **Categoria Energia**: R$ 47.3K
+- **Categoria Travel**: R$ 38.5K
+- **Categoria Recursos Humanos**: R$ 28.1K
+- **Categoria Phones & Wi-Fi**: R$ 25.5K
+- **Categoria F&B / Catering**: R$ 20.1K
 
-### BU: Live_SP
-- **Categoria Material Produção Live**: R$ 936,245.99
-- **Categoria Wood**: R$ 805,771.40
-- **Categoria Carpete / Pisos**: R$ 442,946.16
-- **Categoria Locação de Equipamentos**: R$ 249,600.06
-- **Categoria Comunicação Visual**: R$ 130,806.08
-- **Outras Categorias**: R$ 105,038.16
+### BU: Lagune - Total: R$ 1.4M
+Na BU Lagune, o comprador IAUGUSTO concentra seus gastos em categorias como F&B / Catering (R$ 613.2K), Cleaning services (R$ 199.4K), IT (R$ 112.4K).
+- **Categoria F&B / Catering**: R$ 613.2K
+- **Categoria Cleaning services**: R$ 199.4K
+- **Categoria IT**: R$ 112.4K
+- **Categoria Financeiro**: R$ 84.6K
+- **Categoria Jurídico**: R$ 84.5K
+- **Categoria Manutenção Rio de Janeiro**: R$ 67.5K
+- **Categoria Material de Limpeza**: R$ 45.0K
+- **Categoria Audiovisual**: R$ 37.5K
 
-### BU: Live_RJ
-- **Categoria IT**: R$ 1,742.79
-- **Categoria Material Produção Live**: R$ 580.00
+### BU: Arena - Total: R$ 973.0K
+Na BU Arena, o comprador IAUGUSTO concentra seus gastos em categorias como Jurídico (R$ 309.6K), Cleaning services (R$ 298.0K), Temporary work (R$ 120.0K).
+- **Categoria Jurídico**: R$ 309.6K
+- **Categoria Cleaning services**: R$ 298.0K
+- **Categoria Temporary work**: R$ 120.0K
+- **Categoria Marketing**: R$ 90.0K
+- **Categoria Travel**: R$ 53.3K
+- **Categoria Intragroup**: R$ 26.3K
+- **Categoria Manutenção Rio de Janeiro**: R$ 18.7K
+- **Categoria Administrativo**: R$ 16.3K
 
+### BU: SP Expo - Total: R$ 608.5K
+Na BU SP Expo, o comprador IAUGUSTO concentra seus gastos em categorias como Jurídico (R$ 273.0K), Financeiro (R$ 236.3K), Administrativo (R$ 55.6K).
+- **Categoria Jurídico**: R$ 273.0K
+- **Categoria Financeiro**: R$ 236.3K
+- **Categoria Administrativo**: R$ 55.6K
+- **Categoria Travel**: R$ 26.9K
+- **Categoria Energia**: R$ 10.4K
 
-## Comprador: MMATIAS
-### BU: SP Expo
-- **Categoria IT**: R$ 9,400.00
+### BU: Exhi_SP - Total: R$ 511.6K
+Na BU Exhi_SP, o comprador IAUGUSTO concentra seus gastos em categorias como Marketing (R$ 343.2K), Travel (R$ 150.5K), F&B / Catering (R$ 10.1K).
+- **Categoria Marketing**: R$ 343.2K
+- **Categoria Travel**: R$ 150.5K
+- **Categoria F&B / Catering**: R$ 10.1K
 
-### BU: Riocentro         
-- **Categoria Manutenção Rio de Janeiro**: R$ 394,581.18
-- **Categoria Paisagismo**: R$ 305,400.00
-- **Categoria Safety**: R$ 70,157.03
-- **Categoria Energia**: R$ 49,652.96
-- **Categoria Material de Limpeza**: R$ 28,006.99
-- **Outras Categorias**: R$ 67,911.81
+### BU: Anhembi - Total: R$ 439.5K
+Na BU Anhembi, o comprador IAUGUSTO concentra seus gastos em categorias como Jurídico (R$ 336.8K), Financeiro (R$ 86.6K), Travel (R$ 11.2K).
+- **Categoria Jurídico**: R$ 336.8K
+- **Categoria Financeiro**: R$ 86.6K
+- **Categoria Travel**: R$ 11.2K
 
-### BU: Anhembi
-- **Categoria IT**: R$ 19,116.04
+### BU: SPE Salv - Total: R$ 308.4K
+Na BU SPE Salv, o comprador IAUGUSTO concentra seus gastos em categorias como Financeiro (R$ 185.6K), Jurídico (R$ 46.6K), Manutenção Salvador (R$ 30.4K).
+- **Categoria Financeiro**: R$ 185.6K
+- **Categoria Jurídico**: R$ 46.6K
+- **Categoria Manutenção Salvador**: R$ 30.4K
+- **Categoria Travel**: R$ 27.1K
+- **Categoria Intragroup**: R$ 15.5K
 
-### BU: Live_SP
-- **Categoria IT**: R$ 134,273.28
-
-### BU: SPE Salv
-- **Categoria IT**: R$ 1,619.34
-
-### BU: Arena
-- **Categoria Manutenção Rio de Janeiro**: R$ 181,826.32
-- **Categoria Cleaning services**: R$ 145,025.88
-- **Categoria Bulding fire safety**: R$ 25,945.56
-- **Categoria Locação de Equipamentos**: R$ 11,088.00
-- **Categoria Multi technologies**: R$ 9,669.15
-- **Outras Categorias**: R$ 13,958.91
-
-### BU: Lagune
-- **Categoria Waste treatment and scrap**: R$ 202,548.06
-- **Categoria Manutenção Rio de Janeiro**: R$ 188,028.84
-- **Categoria Bulding fire safety**: R$ 161,248.92
-- **Categoria Energia**: R$ 26,650.00
-- **Categoria Cleaning services**: R$ 21,970.00
-- **Outras Categorias**: R$ 39,053.03
-
-### BU: Exhi_RJ     
-- **Categoria IT**: R$ 88,266.10
-
-### BU: Live_RJ
-- **Categoria Cleaning services**: R$ 62,846.64
-- **Categoria Energia**: R$ 7,600.00
-- **Categoria F&B / Catering**: R$ 1,871.50
-
-### BU: Holding
-- **Categoria IT**: R$ 249,223.89
-- **Categoria Cleaning services**: R$ 231,831.42
-- **Categoria Phones & Wi-Fi**: R$ 10,800.00
-- **Categoria Manutenção Rio de Janeiro**: R$ 2,692.00
-- **Categoria Material Elétrico**: R$ 2,069.70
-- **Outras Categorias**: R$ 4,119.99
-
-### BU: Exhi_SP
-- **Categoria IT**: R$ 11,019.34
+### BU: Santos - Total: R$ 61.2K
+Na BU Santos, o comprador IAUGUSTO concentra seus gastos em categorias como Jurídico (R$ 58.4K).
+- **Categoria Jurídico**: R$ 58.4K
 
 
 ## Comprador: RLAIA
-### BU: SP Expo
-- **Categoria Manutenção São Paulo**: R$ 6,262.00
-- **Categoria Material Produção Live**: R$ 819.00
-- **Categoria EPI**: R$ 470.00
+O comprador RLAIA atua em diversas BU's, com um gasto total de R$ 22.0M. Os principais gastos estão concentrados nas BU's como Live_SP, Live_RJ e Holding.
+### BU: Live_SP - Total: R$ 20.0M
+Na BU Live_SP, o comprador RLAIA concentra seus gastos em categorias como Operational overhead's management (R$ 4.2M), Material Produção Live (R$ 2.3M), Locação de Equipamentos (R$ 2.2M).
+- **Categoria Operational overhead's management**: R$ 4.2M
+- **Categoria Material Produção Live**: R$ 2.3M
+- **Categoria Locação de Equipamentos**: R$ 2.2M
+- **Categoria Carpete / Pisos**: R$ 2.1M
+- **Categoria Mobiliário**: R$ 2.0M
+- **Categoria Material Elétrico**: R$ 1.3M
+- **Categoria Temporary work**: R$ 1.3M
+- **Categoria Wood**: R$ 1.1M
 
-### BU: Anhembi
-- **Categoria Recursos Humanos**: R$ 3,200.00
+### BU: Live_RJ - Total: R$ 1.9M
+Na BU Live_RJ, o comprador RLAIA concentra seus gastos em categorias como Operational overhead's management (R$ 595.1K), Locação de Equipamentos (R$ 430.3K), Mobiliário (R$ 275.4K).
+- **Categoria Operational overhead's management**: R$ 595.1K
+- **Categoria Locação de Equipamentos**: R$ 430.3K
+- **Categoria Mobiliário**: R$ 275.4K
+- **Categoria Energia**: R$ 270.4K
+- **Categoria Marketing**: R$ 75.0K
+- **Categoria Manutenção Rio de Janeiro**: R$ 56.3K
+- **Categoria F&B / Catering**: R$ 47.6K
+- **Categoria Logística**: R$ 45.4K
 
-### BU: Live_SP
-- **Categoria Operational overhead's management**: R$ 4,154,180.21
-- **Categoria Material Produção Live**: R$ 2,305,431.93
-- **Categoria Locação de Equipamentos**: R$ 2,196,496.14
-- **Categoria Carpete / Pisos**: R$ 2,107,529.00
-- **Categoria Mobiliário**: R$ 1,955,505.66
-- **Outras Categorias**: R$ 7,312,782.32
+### BU: Holding - Total: R$ 10.2K
+Na BU Holding, o comprador RLAIA concentra seus gastos em categorias como Recursos Humanos (R$ 10.0K).
+- **Categoria Recursos Humanos**: R$ 10.0K
 
-### BU: Santos
-- **Categoria Manutenção São Paulo**: R$ 1,375.15
 
-### BU: Live_RJ
-- **Categoria Operational overhead's management**: R$ 595,073.00
-- **Categoria Locação de Equipamentos**: R$ 430,263.00
-- **Categoria Mobiliário**: R$ 275,424.00
-- **Categoria Energia**: R$ 270,390.00
-- **Categoria Marketing**: R$ 75,020.00
-- **Outras Categorias**: R$ 282,446.38
-
-### BU: Holding
-- **Categoria Recursos Humanos**: R$ 10,025.00
-- **Categoria Marketing**: R$ 148.00
+## Comprador: EFERREIRA
+O comprador EFERREIRA atua em diversas BU's, com um gasto total de R$ 11.8M. Os principais gastos estão concentrados nas BU's como SPE Salv, Holding e SP Expo.
+### BU: SPE Salv - Total: R$ 11.7M
+Na BU SPE Salv, o comprador EFERREIRA concentra seus gastos em categorias como Manutenção Salvador (R$ 5.1M), Safety (R$ 2.5M), Multi technologies (R$ 1.2M).
+- **Categoria Manutenção Salvador**: R$ 5.1M
+- **Categoria Safety**: R$ 2.5M
+- **Categoria Multi technologies**: R$ 1.2M
+- **Categoria Cleaning services**: R$ 895.5K
+- **Categoria Locação de Equipamentos**: R$ 528.9K
+- **Categoria Marketing**: R$ 445.0K
+- **Categoria Material Elétrico**: R$ 363.2K
+- **Categoria Recursos Humanos**: R$ 137.2K
 
 
 ## Comprador: RSANTOSC
-### BU: Riocentro         
-- **Categoria Manutenção Rio de Janeiro**: R$ 298,813.33
-- **Categoria Material Elétrico**: R$ 20,159.20
-- **Categoria Locação de Equipamentos**: R$ 10,500.25
-- **Categoria Paisagismo**: R$ 1,591.50
+O comprador RSANTOSC atua em diversas BU's, com um gasto total de R$ 6.7M. Os principais gastos estão concentrados nas BU's como Arena, Exhi_RJ      e Exhi_SP.
+### BU: Arena - Total: R$ 2.1M
+Na BU Arena, o comprador RSANTOSC concentra seus gastos em categorias como Energia (R$ 2.1M).
+- **Categoria Energia**: R$ 2.1M
 
-### BU: Arena
-- **Categoria Energia**: R$ 2,055,831.00
+### BU: Exhi_RJ      - Total: R$ 1.6M
+Na BU Exhi_RJ     , o comprador RSANTOSC concentra seus gastos em categorias como Temporary work (R$ 395.3K), Safety (R$ 287.4K), Cleaning services (R$ 277.8K).
+- **Categoria Temporary work**: R$ 395.3K
+- **Categoria Safety**: R$ 287.4K
+- **Categoria Cleaning services**: R$ 277.8K
+- **Categoria Marketing**: R$ 239.8K
+- **Categoria Operational overhead's management**: R$ 123.7K
+- **Categoria Locação de Equipamentos**: R$ 109.7K
+- **Categoria IT**: R$ 87.2K
+- **Categoria Bulding fire safety**: R$ 57.8K
 
-### BU: Lagune
-- **Categoria Manutenção Rio de Janeiro**: R$ 871,534.23
-- **Categoria IT**: R$ 134,172.62
-- **Categoria Material Elétrico**: R$ 63,174.30
-- **Categoria Waste treatment and scrap**: R$ 40,605.00
-- **Categoria Bulding fire safety**: R$ 33,413.44
-- **Outras Categorias**: R$ 47,964.93
+### BU: Exhi_SP - Total: R$ 1.5M
+Na BU Exhi_SP, o comprador RSANTOSC concentra seus gastos em categorias como Audiovisual (R$ 447.5K), Temporary work (R$ 335.8K), Safety (R$ 157.1K).
+- **Categoria Audiovisual**: R$ 447.5K
+- **Categoria Temporary work**: R$ 335.8K
+- **Categoria Safety**: R$ 157.1K
+- **Categoria Cleaning services**: R$ 142.5K
+- **Categoria Intragroup**: R$ 120.4K
+- **Categoria Logística**: R$ 82.3K
+- **Categoria IT**: R$ 76.0K
+- **Categoria Marketing**: R$ 54.2K
 
-### BU: Exhi_RJ     
-- **Categoria Temporary work**: R$ 395,332.64
-- **Categoria Safety**: R$ 287,356.50
-- **Categoria Cleaning services**: R$ 277,777.94
-- **Categoria Marketing**: R$ 239,774.27
-- **Categoria Operational overhead's management**: R$ 123,650.00
-- **Outras Categorias**: R$ 269,687.33
+### BU: Lagune - Total: R$ 1.2M
+Na BU Lagune, o comprador RSANTOSC concentra seus gastos em categorias como Manutenção Rio de Janeiro (R$ 871.5K), IT (R$ 134.2K), Material Elétrico (R$ 63.2K).
+- **Categoria Manutenção Rio de Janeiro**: R$ 871.5K
+- **Categoria IT**: R$ 134.2K
+- **Categoria Material Elétrico**: R$ 63.2K
+- **Categoria Waste treatment and scrap**: R$ 40.6K
+- **Categoria Bulding fire safety**: R$ 33.4K
+- **Categoria Energia**: R$ 21.1K
 
-### BU: Holding
-- **Categoria Marketing**: R$ 7,000.00
-- **Categoria Recursos Humanos**: R$ 1,350.00
-- **Categoria Intragroup**: R$ 1,306.20
-- **Categoria F&B / Catering**: R$ 836.00
-
-### BU: Exhi_SP
-- **Categoria Audiovisual**: R$ 447,519.34
-- **Categoria Temporary work**: R$ 335,819.34
-- **Categoria Safety**: R$ 157,135.76
-- **Categoria Cleaning services**: R$ 142,491.00
-- **Categoria Intragroup**: R$ 120,380.33
-- **Outras Categorias**: R$ 334,754.22
+### BU: Riocentro          - Total: R$ 331.1K
+Na BU Riocentro         , o comprador RSANTOSC concentra seus gastos em categorias como Manutenção Rio de Janeiro (R$ 298.8K), Material Elétrico (R$ 20.2K), Locação de Equipamentos (R$ 10.5K).
+- **Categoria Manutenção Rio de Janeiro**: R$ 298.8K
+- **Categoria Material Elétrico**: R$ 20.2K
+- **Categoria Locação de Equipamentos**: R$ 10.5K
 
 
-## Comprador: Total Geral
-### BU: SP Expo
-- **Categoria Total Geral**: R$ 79,552,843.90
+## Comprador: JQUADROS
+O comprador JQUADROS atua em diversas BU's, com um gasto total de R$ 4.2M. Os principais gastos estão concentrados nas BU's como Live_SP, SP Expo e Santos.
+### BU: Live_SP - Total: R$ 3.2M
+Na BU Live_SP, o comprador JQUADROS concentra seus gastos em categorias como Material Produção Live (R$ 995.0K), Carpete / Pisos (R$ 986.9K), Wood (R$ 763.1K).
+- **Categoria Material Produção Live**: R$ 995.0K
+- **Categoria Carpete / Pisos**: R$ 986.9K
+- **Categoria Wood**: R$ 763.1K
+- **Categoria Material Elétrico**: R$ 266.0K
+- **Categoria Comunicação Visual**: R$ 94.5K
+- **Categoria Manutenção São Paulo**: R$ 61.1K
+- **Categoria Logística**: R$ 32.9K
+- **Categoria EPI**: R$ 16.2K
 
-### BU: Riocentro         
-- **Categoria Total Geral**: R$ 49,234,221.05
+### BU: SP Expo - Total: R$ 840.0K
+Na BU SP Expo, o comprador JQUADROS concentra seus gastos em categorias como Manutenção São Paulo (R$ 802.6K), Material Elétrico (R$ 19.3K).
+- **Categoria Manutenção São Paulo**: R$ 802.6K
+- **Categoria Material Elétrico**: R$ 19.3K
 
-### BU: Anhembi
-- **Categoria Total Geral**: R$ 46,470,187.59
+### BU: Santos - Total: R$ 79.6K
+Na BU Santos, o comprador JQUADROS concentra seus gastos em categorias como Manutenção São Paulo (R$ 72.6K).
+- **Categoria Manutenção São Paulo**: R$ 72.6K
 
-### BU: Live_SP
-- **Categoria Total Geral**: R$ 34,244,900.43
 
-### BU: SPE Salv
-- **Categoria Total Geral**: R$ 16,584,652.78
+## Comprador: MMATIAS
+O comprador MMATIAS atua em diversas BU's, com um gasto total de R$ 2.8M. Os principais gastos estão concentrados nas BU's como Riocentro         , Lagune e Holding.
+### BU: Riocentro          - Total: R$ 915.7K
+Na BU Riocentro         , o comprador MMATIAS concentra seus gastos em categorias como Manutenção Rio de Janeiro (R$ 394.6K), Paisagismo (R$ 305.4K), Safety (R$ 70.2K).
+- **Categoria Manutenção Rio de Janeiro**: R$ 394.6K
+- **Categoria Paisagismo**: R$ 305.4K
+- **Categoria Safety**: R$ 70.2K
+- **Categoria Energia**: R$ 49.7K
+- **Categoria Material de Limpeza**: R$ 28.0K
+- **Categoria IT**: R$ 24.7K
+- **Categoria Marketing**: R$ 13.2K
+- **Categoria Cleaning services**: R$ 10.7K
 
-### BU: Arena
-- **Categoria Total Geral**: R$ 15,569,499.73
+### BU: Lagune - Total: R$ 639.5K
+Na BU Lagune, o comprador MMATIAS concentra seus gastos em categorias como Waste treatment and scrap (R$ 202.5K), Manutenção Rio de Janeiro (R$ 188.0K), Bulding fire safety (R$ 161.2K).
+- **Categoria Waste treatment and scrap**: R$ 202.5K
+- **Categoria Manutenção Rio de Janeiro**: R$ 188.0K
+- **Categoria Bulding fire safety**: R$ 161.2K
+- **Categoria Energia**: R$ 26.6K
+- **Categoria Cleaning services**: R$ 22.0K
+- **Categoria IT**: R$ 17.2K
 
-### BU: Lagune
-- **Categoria Total Geral**: R$ 10,147,699.51
+### BU: Holding - Total: R$ 500.7K
+Na BU Holding, o comprador MMATIAS concentra seus gastos em categorias como IT (R$ 249.2K), Cleaning services (R$ 231.8K), Phones & Wi-Fi (R$ 10.8K).
+- **Categoria IT**: R$ 249.2K
+- **Categoria Cleaning services**: R$ 231.8K
+- **Categoria Phones & Wi-Fi**: R$ 10.8K
 
-### BU: Exhi_RJ     
-- **Categoria Total Geral**: R$ 7,895,395.03
+### BU: Arena - Total: R$ 387.5K
+Na BU Arena, o comprador MMATIAS concentra seus gastos em categorias como Manutenção Rio de Janeiro (R$ 181.8K), Cleaning services (R$ 145.0K), Bulding fire safety (R$ 25.9K).
+- **Categoria Manutenção Rio de Janeiro**: R$ 181.8K
+- **Categoria Cleaning services**: R$ 145.0K
+- **Categoria Bulding fire safety**: R$ 25.9K
+- **Categoria Locação de Equipamentos**: R$ 11.1K
 
-### BU: Santos
-- **Categoria Total Geral**: R$ 6,794,822.25
+### BU: Live_SP - Total: R$ 134.3K
+Na BU Live_SP, o comprador MMATIAS concentra seus gastos em categorias como IT (R$ 134.3K).
+- **Categoria IT**: R$ 134.3K
 
-### BU: Live_RJ
-- **Categoria Total Geral**: R$ 6,477,386.73
+### BU: Exhi_RJ      - Total: R$ 88.3K
+Na BU Exhi_RJ     , o comprador MMATIAS concentra seus gastos em categorias como IT (R$ 88.3K).
+- **Categoria IT**: R$ 88.3K
 
-### BU: Holding
-- **Categoria Total Geral**: R$ 5,003,571.41
+### BU: Live_RJ - Total: R$ 72.3K
+Na BU Live_RJ, o comprador MMATIAS concentra seus gastos em categorias como Cleaning services (R$ 62.8K).
+- **Categoria Cleaning services**: R$ 62.8K
 
-### BU: Exhi_SP
-- **Categoria Total Geral**: R$ 2,135,693.17
+### BU: Anhembi - Total: R$ 19.1K
+Na BU Anhembi, o comprador MMATIAS concentra seus gastos em categorias como IT (R$ 19.1K).
+- **Categoria IT**: R$ 19.1K
+
+### BU: Exhi_SP - Total: R$ 11.0K
+Na BU Exhi_SP, o comprador MMATIAS concentra seus gastos em categorias como IT (R$ 11.0K).
+- **Categoria IT**: R$ 11.0K
+
+
+## Comprador: LCOELHO
+O comprador LCOELHO atua em diversas BU's, com um gasto total de R$ 2.7M. Os principais gastos estão concentrados nas BU's como Live_SP, SP Expo e Live_RJ.
+### BU: Live_SP - Total: R$ 2.7M
+Na BU Live_SP, o comprador LCOELHO concentra seus gastos em categorias como Material Produção Live (R$ 936.2K), Wood (R$ 805.8K), Carpete / Pisos (R$ 442.9K).
+- **Categoria Material Produção Live**: R$ 936.2K
+- **Categoria Wood**: R$ 805.8K
+- **Categoria Carpete / Pisos**: R$ 442.9K
+- **Categoria Locação de Equipamentos**: R$ 249.6K
+- **Categoria Comunicação Visual**: R$ 130.8K
+- **Categoria Material Elétrico**: R$ 50.2K
+- **Categoria Logística**: R$ 14.8K
+- **Categoria Mobiliário**: R$ 13.0K
+
+### BU: SP Expo - Total: R$ 11.4K
+Na BU SP Expo, o comprador LCOELHO concentra seus gastos em categorias como Manutenção São Paulo (R$ 11.4K).
+- **Categoria Manutenção São Paulo**: R$ 11.4K
+
+
+## Comprador: JMARTINS
+O comprador JMARTINS atua em diversas BU's, com um gasto total de R$ 2.0M. Os principais gastos estão concentrados nas BU's como SP Expo, Santos e Riocentro         .
+### BU: SP Expo - Total: R$ 2.0M
+Na BU SP Expo, o comprador JMARTINS concentra seus gastos em categorias como Manutenção São Paulo (R$ 827.3K), Marketing (R$ 636.5K), Energia (R$ 285.6K).
+- **Categoria Manutenção São Paulo**: R$ 827.3K
+- **Categoria Marketing**: R$ 636.5K
+- **Categoria Energia**: R$ 285.6K
+- **Categoria Material Elétrico**: R$ 128.6K
+- **Categoria Locação de Equipamentos**: R$ 104.0K
+- **Categoria Material de Limpeza**: R$ 10.6K
+
+### BU: Santos - Total: R$ 25.3K
+Na BU Santos, o comprador JMARTINS concentra seus gastos em categorias como Manutenção São Paulo (R$ 23.7K).
+- **Categoria Manutenção São Paulo**: R$ 23.7K
+
+
+## Comprador: JCARVALHO
+O comprador JCARVALHO atua em diversas BU's, com um gasto total de R$ 1.7M. Os principais gastos estão concentrados nas BU's como SP Expo, Anhembi e Live_SP.
+### BU: SP Expo - Total: R$ 788.4K
+Na BU SP Expo, o comprador JCARVALHO concentra seus gastos em categorias como Manutenção São Paulo (R$ 462.1K), Energia (R$ 161.7K), Locação de Equipamentos (R$ 71.9K).
+- **Categoria Manutenção São Paulo**: R$ 462.1K
+- **Categoria Energia**: R$ 161.7K
+- **Categoria Locação de Equipamentos**: R$ 71.9K
+- **Categoria Material Elétrico**: R$ 48.9K
+- **Categoria EPI**: R$ 13.4K
+- **Categoria Material de Limpeza**: R$ 11.4K
+- **Categoria Recursos Humanos**: R$ 10.1K
+
+### BU: Anhembi - Total: R$ 605.0K
+Na BU Anhembi, o comprador JCARVALHO concentra seus gastos em categorias como Manutenção São Paulo (R$ 265.5K), Material Elétrico (R$ 259.3K), Material de Limpeza (R$ 68.2K).
+- **Categoria Manutenção São Paulo**: R$ 265.5K
+- **Categoria Material Elétrico**: R$ 259.3K
+- **Categoria Material de Limpeza**: R$ 68.2K
+
+### BU: Live_SP - Total: R$ 122.1K
+Na BU Live_SP, o comprador JCARVALHO concentra seus gastos em categorias como Recursos Humanos (R$ 46.4K), Material Produção Live (R$ 32.3K), Mobiliário (R$ 24.4K).
+- **Categoria Recursos Humanos**: R$ 46.4K
+- **Categoria Material Produção Live**: R$ 32.3K
+- **Categoria Mobiliário**: R$ 24.4K
+- **Categoria Audiovisual**: R$ 12.1K
+
+### BU: Santos - Total: R$ 100.8K
+Na BU Santos, o comprador JCARVALHO concentra seus gastos em categorias como Manutenção São Paulo (R$ 85.9K).
+- **Categoria Manutenção São Paulo**: R$ 85.9K
+
+### BU: Holding - Total: R$ 93.4K
+Na BU Holding, o comprador JCARVALHO concentra seus gastos em categorias como Recursos Humanos (R$ 71.9K), Material de Limpeza (R$ 13.1K).
+- **Categoria Recursos Humanos**: R$ 71.9K
+- **Categoria Material de Limpeza**: R$ 13.1K
+
+
+# Análise Detalhada com Resumo por Comprador, BU e Categorias
+
 
