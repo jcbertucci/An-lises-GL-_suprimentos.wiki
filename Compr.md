@@ -1,7 +1,7 @@
 ## Comprador: Total Geral
 
-| BU           | Categoria                        | Gasto      |
-|--------------|----------------------------------|------------|
+| BU           | Categoria                       
+|--------------|----------------------------------
 | SP Expo | 79.6M |
 | Riocentro | 49.2M |
 | Anhembi | 46.5M |
