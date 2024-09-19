@@ -2,18 +2,18 @@
 
 | BU           | Categoria                        | Gasto      |
 |--------------|----------------------------------|------------|
-| SP Expo | Total Geral** | 79.6M |
-| Riocentro | Total Geral** | 49.2M |
-| Anhembi | Total Geral** | 46.5M |
-| Live_SP | Total Geral** | 34.2M |
-| SPE Salv | Total Geral** | 16.6M |
-| Arena | Total Geral** | 15.6M |
-| Lagune | Total Geral** | 10.1M |
-| Exhi_RJ | Total Geral** | 7.9M |
-| Santos | Total Geral** | 6.8M |
-| Live_RJ | Total Geral** | 6.5M |
-| Holding | Total Geral** | 5.0M |
-| Exhi_SP | Total Geral** | 2.1M |
+| SP Expo | 79.6M |
+| Riocentro | 49.2M |
+| Anhembi | 46.5M |
+| Live_SP |  34.2M |
+| SPE Salv |  16.6M |
+| Arena |  15.6M |
+| Lagune |10.1M |
+| Exhi_RJ |  7.9M |
+| Santos | 6.8M |
+| Live_RJ |  6.5M |
+| Holding |  5.0M |
+| Exhi_SP |  2.1M |
 ## Comprador: DSANTOS
 
 | BU           | Categoria                        | Gasto      |
